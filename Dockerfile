@@ -16,13 +16,13 @@
 #####################################
 # shellcheck disable=SC2086
 # shellcheck disable=SC2046
-FROM ghcr.io/linuxserver/baseimage-alpine:3.24-12e32735-ls19
+FROM ghcr.io/linuxserver/baseimage-alpine:3.24-ce12a13f-ls20
 LABEL org.opencontainers.image.source="https://github.com/cyb3rgh05t/docker-uploader"
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 
-ARG ALPINE_VERSION=3.24-12e32735-ls19
+ARG ALPINE_VERSION=3.24-ce12a13f-ls20
 
 RUN \
   echo "**** update packages ****" && \
